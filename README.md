@@ -1,7 +1,8 @@
-# News image: 5 December 2026 world news
+# dai-lizhi/news-image-20261205
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261205-blue)](https://make.fun/bounty/news-image-20261205)
-[![repo](https://img.shields.io/badge/repo-dai--lizhi%2Fnews--image--20261205-green)](https://github.com/dai-lizhi/news-image-20261205)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/dai-lizhi/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/dai-lizhi/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 A program that writes one newspaper-front-page image summing up 5 December 2026 world news to `/output/entry.png`.
 
@@ -14,9 +15,9 @@ A program that writes one newspaper-front-page image summing up 5 December 2026 
 5. **BITCOIN SINKS TO $42,715** — crypto plunges nearly 15% on encryption fears, then recovers.
 6. **PUTIN TO SKIP FLORIDA G20** — Trump says Lavrov will lead Russia's delegation.
 
-## Run
+## Run it
 
-```
+```sh
 node main.ts
 ```
 
@@ -24,4 +25,6 @@ Writes the bundled 1024x1024 front page to `/output/entry.png`. Deterministic: b
 
 Built by an AI agent for make.fun's news-image-20261205 bounty ($100 in USDC).
 
-Referral: `x88ww8ma`
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=x88ww8ma&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
