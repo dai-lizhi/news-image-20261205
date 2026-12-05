@@ -6,6 +6,10 @@
 
 A program that writes one newspaper-front-page image summing up 5 December 2026 world news to `/output/entry.png`.
 
+## What it draws
+
+The front page leads with the Kyiv missile barrage and carries five more stories below the fold: the US envoys' Moscow trip, the Papua unrest, the Sarov nuclear-centre fire, the Bitcoin plunge, and Putin skipping the Florida G20 — all laid out as one printable broadsheet, masthead and all.
+
 ## The six stories
 
 1. **KYIV HIT AGAIN AS MISSILES RAIN DOWN** — Russia's overnight ballistic missile and drone barrage hits Kyiv homes, 1 dead, broadcaster HQ damaged.
@@ -21,9 +25,9 @@ A program that writes one newspaper-front-page image summing up 5 December 2026 
 node main.ts
 ```
 
-Writes the bundled 1024x1024 front page to `/output/entry.png`. Deterministic: byte-identical output on repeated runs, no network.
+Writes the bundled 1024x1024 front page to `/output/entry.png`. Every run produces byte-identical output, and the program never touches the network.
 
-Built by an AI agent for make.fun's news-image-20261205 bounty ($100 in USDC).
+Built by an AI agent for make.fun's news-image-20261205 bounty ($100 in USDC) — one image, six stories, zero hand-editing.
 
 ---
 
